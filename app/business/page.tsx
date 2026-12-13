@@ -47,12 +47,12 @@ export default function BusinessPage() {
   return (
     <div>
       {/* Hero */}
-      <section className="relative overflow-hidden py-20 px-4 sm:px-6 lg:px-8" style={{ background: '#0A0A0B' }}>
+      <section className="relative overflow-hidden pt-12 pb-16 px-4 sm:px-6 lg:px-8" style={{ background: '#0A0A0B' }}>
         <div
           className="absolute inset-0 pointer-events-none"
           style={{
             opacity: 0.06,
-            backgroundImage: 'radial-gradient(circle, rgba(201,162,39,0.8) 1px, transparent 1px)',
+            backgroundImage: 'radial-gradient(circle, rgba(188,131,24,0.8) 1px, transparent 1px)',
             backgroundSize: '28px 28px',
           }}
           aria-hidden="true"
@@ -96,11 +96,11 @@ export default function BusinessPage() {
             <div
               key={title}
               className="p-6 rounded-lg"
-              style={{ background: '#111214', border: '1px solid rgba(201,162,39,0.12)' }}
+              style={{ background: '#111214', border: '1px solid rgba(188,131,24,0.12)' }}
             >
               <div
                 className="flex items-center justify-center rounded-full mb-4"
-                style={{ width: 40, height: 40, background: 'rgba(201,162,39,0.1)', border: '1px solid rgba(201,162,39,0.3)', color: '#C9A227' }}
+                style={{ width: 40, height: 40, background: 'rgba(188,131,24,0.1)', border: '1px solid rgba(188,131,24,0.3)', color: '#BC8318' }}
               >
                 <Icon size={18} aria-hidden="true" />
               </div>
@@ -112,7 +112,7 @@ export default function BusinessPage() {
       </section>
 
       {/* How it works */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8" style={{ background: '#111214', borderTop: '1px solid rgba(201,162,39,0.12)' }}>
+      <section className="py-20 px-4 sm:px-6 lg:px-8" style={{ background: '#111214', borderTop: '1px solid rgba(188,131,24,0.12)' }}>
         <div className="max-w-7xl mx-auto">
           <div className="section-rule" />
           <span className="tac-label">How It Works</span>
@@ -150,7 +150,7 @@ export default function BusinessPage() {
               <li key={w} className="flex items-center gap-3">
                 <div
                   className="flex items-center justify-center flex-shrink-0 rounded-full"
-                  style={{ width: 20, height: 20, background: 'rgba(201,162,39,0.1)', border: '1px solid rgba(201,162,39,0.3)', color: '#C9A227' }}
+                  style={{ width: 20, height: 20, background: 'rgba(188,131,24,0.1)', border: '1px solid rgba(188,131,24,0.3)', color: '#BC8318' }}
                 >
                   <Check size={11} aria-hidden="true" />
                 </div>
@@ -159,7 +159,7 @@ export default function BusinessPage() {
             ))}
           </ul>
         </div>
-        <div className="p-8 rounded-xl text-center" style={{ background: '#111214', border: '1px solid rgba(201,162,39,0.2)' }}>
+        <div className="p-8 rounded-xl text-center" style={{ background: '#111214', border: '1px solid rgba(188,131,24,0.2)' }}>
           <h3 className="font-heading font-black text-brand-text mb-3" style={{ fontSize: 24 }}>
             Have a project or a deadline?
           </h3>

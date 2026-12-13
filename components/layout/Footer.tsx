@@ -3,7 +3,7 @@ import { Camera, PlayCircle, Music2, Shield } from 'lucide-react';
 
 export default function Footer() {
   return (
-    <footer style={{ background: '#07070A', borderTop: '1px solid rgba(201,162,39,0.15)' }}>
+    <footer style={{ background: '#07070A', borderTop: '1px solid rgba(188,131,24,0.15)' }}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
 
@@ -19,7 +19,7 @@ export default function Footer() {
               style={{ height: 56, width: 'auto' }}
             />
             <div className="flex items-center gap-2 mb-3">
-              <Shield size={12} style={{ color: '#C9A227' }} aria-hidden="true" />
+              <Shield size={12} style={{ color: '#BC8318' }} aria-hidden="true" />
               <span className="tac-label" style={{ fontSize: 9 }}>Veteran-Owned &amp; Operated</span>
             </div>
             <p className="font-body text-white/40 text-sm leading-relaxed">
@@ -78,7 +78,7 @@ export default function Footer() {
                   style={{
                     fontSize: 11,
                     background: 'rgba(255,255,255,0.04)',
-                    border: '1px solid rgba(201,162,39,0.15)',
+                    border: '1px solid rgba(188,131,24,0.15)',
                     padding: '6px 10px',
                     borderRadius: 4,
                     letterSpacing: '0.05em',

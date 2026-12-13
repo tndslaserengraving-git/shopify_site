@@ -32,8 +32,8 @@ export default function Step1ProductType({ state, update }: Props) {
             style={
               state.productType === value
                 ? {
-                    border: '2px solid #C9A227',
-                    background: 'rgba(201,162,39,0.07)',
+                    border: '2px solid #BC8318',
+                    background: 'rgba(188,131,24,0.07)',
                     color: '#EDEBE6',
                   }
                 : {
@@ -44,7 +44,7 @@ export default function Step1ProductType({ state, update }: Props) {
             }
             onMouseEnter={(e) => {
               if (state.productType !== value) {
-                (e.currentTarget as HTMLElement).style.borderColor = 'rgba(201,162,39,0.35)';
+                (e.currentTarget as HTMLElement).style.borderColor = 'rgba(188,131,24,0.35)';
                 (e.currentTarget as HTMLElement).style.color = 'rgba(237,235,230,0.7)';
               }
             }}

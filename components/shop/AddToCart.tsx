@@ -149,7 +149,7 @@ export default function AddToCart({ variants, options, requiresCustomization = f
   return (
     <div className="flex flex-col gap-5">
       {displayPrice && (
-        <p className="font-body font-bold text-2xl" style={{ color: '#C9A227' }}>
+        <p className="font-body font-bold text-2xl" style={{ color: '#BC8318' }}>
           {displayPrice}
         </p>
       )}
@@ -178,10 +178,10 @@ export default function AddToCart({ variants, options, requiresCustomization = f
                         textTransform: 'uppercase',
                         borderRadius: 3,
                         border: isSelected
-                          ? '1px solid rgba(201,162,39,0.8)'
-                          : '1px solid rgba(201,162,39,0.25)',
-                        background: isSelected ? 'rgba(201,162,39,0.12)' : 'transparent',
-                        color: available ? '#EDD56A' : 'rgba(255,255,255,0.25)',
+                          ? '1px solid rgba(188,131,24,0.8)'
+                          : '1px solid rgba(188,131,24,0.25)',
+                        background: isSelected ? 'rgba(188,131,24,0.12)' : 'transparent',
+                        color: available ? '#E9B54A' : 'rgba(255,255,255,0.25)',
                         cursor: available ? 'pointer' : 'not-allowed',
                         textDecoration: available ? 'none' : 'line-through',
                         opacity: available ? 1 : 0.5,
@@ -224,10 +224,10 @@ export default function AddToCart({ variants, options, requiresCustomization = f
                   textTransform: 'uppercase',
                   borderRadius: 3,
                   border: selectedId === v.id
-                    ? '1px solid rgba(201,162,39,0.8)'
-                    : '1px solid rgba(201,162,39,0.25)',
-                  background: selectedId === v.id ? 'rgba(201,162,39,0.12)' : 'transparent',
-                  color: v.availableForSale ? '#EDD56A' : 'rgba(255,255,255,0.25)',
+                    ? '1px solid rgba(188,131,24,0.8)'
+                    : '1px solid rgba(188,131,24,0.25)',
+                  background: selectedId === v.id ? 'rgba(188,131,24,0.12)' : 'transparent',
+                  color: v.availableForSale ? '#E9B54A' : 'rgba(255,255,255,0.25)',
                   cursor: v.availableForSale ? 'pointer' : 'not-allowed',
                   textDecoration: v.availableForSale ? 'none' : 'line-through',
                 }}
@@ -258,7 +258,7 @@ export default function AddToCart({ variants, options, requiresCustomization = f
               className="font-body text-brand-text resize-none"
               style={{
                 background: 'rgba(255,255,255,0.04)',
-                border: '1px solid rgba(201,162,39,0.25)',
+                border: '1px solid rgba(188,131,24,0.25)',
                 borderRadius: 3,
                 padding: '10px 12px',
                 fontSize: 13,
@@ -278,7 +278,7 @@ export default function AddToCart({ variants, options, requiresCustomization = f
               className="flex items-center gap-3 cursor-pointer transition-colors"
               style={{
                 background: 'rgba(255,255,255,0.03)',
-                border: '1px dashed rgba(201,162,39,0.3)',
+                border: '1px dashed rgba(188,131,24,0.3)',
                 borderRadius: 3,
                 padding: '10px 14px',
               }}
@@ -322,7 +322,7 @@ export default function AddToCart({ variants, options, requiresCustomization = f
             className="font-body font-bold text-brand-text transition-colors hover:text-gold"
             style={{
               width: 36, height: 36,
-              border: '1px solid rgba(201,162,39,0.25)',
+              border: '1px solid rgba(188,131,24,0.25)',
               borderRight: 'none',
               borderRadius: '3px 0 0 3px',
               background: 'rgba(255,255,255,0.03)',
@@ -336,7 +336,7 @@ export default function AddToCart({ variants, options, requiresCustomization = f
             className="font-body font-bold text-brand-text flex items-center justify-center"
             style={{
               width: 48, height: 36,
-              border: '1px solid rgba(201,162,39,0.25)',
+              border: '1px solid rgba(188,131,24,0.25)',
               background: 'rgba(255,255,255,0.03)',
               fontSize: 14,
             }}
@@ -348,7 +348,7 @@ export default function AddToCart({ variants, options, requiresCustomization = f
             className="font-body font-bold text-brand-text transition-colors hover:text-gold"
             style={{
               width: 36, height: 36,
-              border: '1px solid rgba(201,162,39,0.25)',
+              border: '1px solid rgba(188,131,24,0.25)',
               borderLeft: 'none',
               borderRadius: '0 3px 3px 0',
               background: 'rgba(255,255,255,0.03)',

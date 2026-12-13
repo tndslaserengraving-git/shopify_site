@@ -16,11 +16,11 @@ const DESIGN_STYLES: { value: DesignStyle; label: string; desc: string }[] = [
 const inputCls =
   'w-full rounded-lg px-4 py-2.5 font-body text-sm text-brand-text bg-white/5 outline-none transition-all duration-150';
 const inputStyle = { border: '1px solid rgba(237,235,230,0.12)' };
-const inputFocusStyle = { border: '1px solid rgba(201,162,39,0.6)', boxShadow: '0 0 0 2px rgba(201,162,39,0.12)' };
+const inputFocusStyle = { border: '1px solid rgba(188,131,24,0.6)', boxShadow: '0 0 0 2px rgba(188,131,24,0.12)' };
 
 function goldSelected(selected: boolean) {
   return selected
-    ? { border: '2px solid #C9A227', background: 'rgba(201,162,39,0.07)', color: '#EDEBE6' }
+    ? { border: '2px solid #BC8318', background: 'rgba(188,131,24,0.07)', color: '#EDEBE6' }
     : { border: '2px solid rgba(237,235,230,0.08)', background: 'transparent', color: 'rgba(237,235,230,0.4)' };
 }
 
@@ -48,7 +48,7 @@ export default function Step2Details({ state, update }: Props) {
       {/* Text to engrave */}
       <div>
         <label htmlFor="engraveText" className="font-body font-semibold text-brand-text text-sm block mb-1.5">
-          Text to Engrave <span style={{ color: '#C9A227' }}>*</span>
+          Text to Engrave <span style={{ color: '#BC8318' }}>*</span>
         </label>
         <input
           id="engraveText"
@@ -67,7 +67,7 @@ export default function Step2Details({ state, update }: Props) {
       <div className="grid grid-cols-2 gap-4">
         <div>
           <label htmlFor="size" className="font-body font-semibold text-brand-text text-sm block mb-1.5">
-            Size <span style={{ color: '#C9A227' }}>*</span>
+            Size <span style={{ color: '#BC8318' }}>*</span>
           </label>
           <select
             id="size"

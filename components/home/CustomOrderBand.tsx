@@ -10,12 +10,12 @@ export default function CustomOrderBand() {
       {/* Vertical gold side bars */}
       <div
         className="absolute left-0 top-0 bottom-0 w-1 pointer-events-none"
-        style={{ background: 'linear-gradient(180deg, transparent, #C9A227, transparent)' }}
+        style={{ background: 'linear-gradient(180deg, transparent, #BC8318, transparent)' }}
         aria-hidden="true"
       />
       <div
         className="absolute right-0 top-0 bottom-0 w-1 pointer-events-none"
-        style={{ background: 'linear-gradient(180deg, transparent, #C9A227, transparent)' }}
+        style={{ background: 'linear-gradient(180deg, transparent, #BC8318, transparent)' }}
         aria-hidden="true"
       />
       {/* Diagonal accent lines */}
@@ -24,7 +24,7 @@ export default function CustomOrderBand() {
         style={{
           opacity: 0.05,
           backgroundImage:
-            'repeating-linear-gradient(60deg, transparent, transparent 40px, rgba(201,162,39,0.8) 40px, rgba(201,162,39,0.8) 41px)',
+            'repeating-linear-gradient(60deg, transparent, transparent 40px, rgba(188,131,24,0.8) 40px, rgba(188,131,24,0.8) 41px)',
         }}
         aria-hidden="true"
       />

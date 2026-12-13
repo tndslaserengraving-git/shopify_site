@@ -29,7 +29,7 @@ export default async function Hero() {
   return (
     <section
       className="relative flex items-center overflow-hidden"
-      style={{ minHeight: '90svh', background: '#0A0A0B' }}
+      style={{ background: '#0A0A0B' }}
       aria-label="Hero"
     >
       {/* Dot-grid texture */}
@@ -37,7 +37,7 @@ export default async function Hero() {
         className="absolute inset-0 pointer-events-none"
         style={{
           opacity: 0.07,
-          backgroundImage: 'radial-gradient(circle, rgba(201,162,39,0.8) 1px, transparent 1px)',
+          backgroundImage: 'radial-gradient(circle, rgba(188,131,24,0.8) 1px, transparent 1px)',
           backgroundSize: '28px 28px',
         }}
         aria-hidden="true"
@@ -54,18 +54,18 @@ export default async function Hero() {
         style={{
           top: -120, right: -80, width: 500, height: 500,
           borderRadius: '50%',
-          background: 'radial-gradient(circle, rgba(201,162,39,0.07) 0%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(188,131,24,0.07) 0%, transparent 70%)',
         }}
         aria-hidden="true"
       />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-14 lg:pt-14 lg:pb-16 w-full">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
 
           {/* ── Left: Copy ── */}
           <div>
             {/* Veteran label */}
-            <div className="flex items-center gap-2 mb-6" style={{ color: '#C9A227' }}>
+            <div className="flex items-center gap-2 mb-6" style={{ color: '#BC8318' }}>
               {STAR}
               <span className="tac-label">Veteran-Owned · St. Augustine, FL</span>
               {STAR}
@@ -109,7 +109,7 @@ export default async function Hero() {
               className="flex flex-wrap items-center gap-5 pt-6"
               style={{ borderTop: '1px solid rgba(237,235,230,0.08)' }}
             >
-              <div className="flex items-center gap-2" style={{ color: '#C9A227' }}>
+              <div className="flex items-center gap-2" style={{ color: '#BC8318' }}>
                 <Shield size={14} aria-hidden="true" />
                 <span className="font-body font-semibold text-white/50 text-xs">U.S. Military Veteran</span>
               </div>
@@ -130,7 +130,7 @@ export default async function Hero() {
                 style={{
                   aspectRatio: '1',
                   background: '#111214',
-                  border: '1px solid rgba(201,162,39,0.18)',
+                  border: '1px solid rgba(188,131,24,0.18)',
                   borderRadius: 6,
                 }}
               >
@@ -147,7 +147,7 @@ export default async function Hero() {
                     className="absolute inset-0 flex flex-col items-center justify-center gap-1"
                     style={{
                       backgroundImage:
-                        'repeating-linear-gradient(45deg, transparent, transparent 8px, rgba(201,162,39,0.04) 8px, rgba(201,162,39,0.04) 9px)',
+                        'repeating-linear-gradient(45deg, transparent, transparent 8px, rgba(188,131,24,0.04) 8px, rgba(188,131,24,0.04) 9px)',
                     }}
                   >
                     <span className="font-mono text-white/20" style={{ fontSize: 9 }}>[ product photo ]</span>
@@ -167,8 +167,8 @@ export default async function Hero() {
                     className="tac-label"
                     style={{
                       fontSize: 8,
-                      background: 'rgba(201,162,39,0.12)',
-                      border: '1px solid rgba(201,162,39,0.25)',
+                      background: 'rgba(188,131,24,0.12)',
+                      border: '1px solid rgba(188,131,24,0.25)',
                       padding: '2px 6px',
                       borderRadius: 2,
                     }}

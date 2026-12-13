@@ -4,7 +4,7 @@ import { validateAdminRequest, validateAdminToken } from '@/lib/admin-sig';
 
 function htmlResponse(message: string, status = 200) {
   return new Response(
-    `<!DOCTYPE html><html><body style="font-family:sans-serif;padding:40px;background:#07070A;color:#fff"><p>${message}</p><a href="/reviews" style="color:#C9A227">View all reviews</a></body></html>`,
+    `<!DOCTYPE html><html><body style="font-family:sans-serif;padding:40px;background:#07070A;color:#fff"><p>${message}</p><a href="/reviews" style="color:#BC8318">View all reviews</a></body></html>`,
     { status, headers: { 'Content-Type': 'text/html' } },
   );
 }

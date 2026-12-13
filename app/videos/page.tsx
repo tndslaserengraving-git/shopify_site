@@ -72,7 +72,7 @@ export default async function VideosPage() {
           <div className="mb-12">
             <div
               className="aspect-video w-full rounded overflow-hidden"
-              style={{ border: '1px solid rgba(201,162,39,0.15)' }}
+              style={{ border: '1px solid rgba(188,131,24,0.15)' }}
             >
               <iframe
                 src={`https://www.youtube-nocookie.com/embed/${featured.id}`}
@@ -101,7 +101,7 @@ export default async function VideosPage() {
               >
                 <div
                   className="rounded overflow-hidden transition-all duration-150"
-                  style={{ border: '1px solid rgba(201,162,39,0.15)' }}
+                  style={{ border: '1px solid rgba(188,131,24,0.15)' }}
                 >
                   <div className="relative aspect-video">
                     {/* eslint-disable-next-line @next/next/no-img-element */}

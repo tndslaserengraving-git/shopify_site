@@ -19,7 +19,7 @@ export default async function ReviewsSection() {
   if (reviews.length === 0) return null;
 
   return (
-    <section style={{ background: '#07070A', borderTop: '1px solid rgba(201,162,39,0.1)' }}>
+    <section style={{ background: '#07070A', borderTop: '1px solid rgba(188,131,24,0.1)' }}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="text-center mb-12">
           <p className="tac-label mb-3" style={{ fontSize: 9 }}>CUSTOMER REVIEWS</p>
@@ -33,13 +33,13 @@ export default async function ReviewsSection() {
               <div
                 key={review.id}
                 style={{
-                  border: '1px solid rgba(201,162,39,0.15)',
+                  border: '1px solid rgba(188,131,24,0.15)',
                   borderRadius: 6,
                   padding: '20px 24px',
                   background: 'rgba(255,255,255,0.02)',
                 }}
               >
-                <div className="mb-3" style={{ color: '#C9A227', fontSize: 16, letterSpacing: 2 }}>
+                <div className="mb-3" style={{ color: '#BC8318', fontSize: 16, letterSpacing: 2 }}>
                   {'★'.repeat(review.rating)}{'☆'.repeat(5 - review.rating)}
                 </div>
                 <p className="font-body text-white/70 text-sm leading-relaxed mb-4">

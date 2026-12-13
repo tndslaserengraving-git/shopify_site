@@ -28,18 +28,18 @@ export default async function ReviewsPage() {
               <div
                 key={review.id}
                 style={{
-                  border: '1px solid rgba(201,162,39,0.15)',
+                  border: '1px solid rgba(188,131,24,0.15)',
                   borderRadius: 6,
                   padding: '16px 20px',
                   background: 'rgba(255,255,255,0.02)',
                 }}
               >
                 <div className="flex items-center gap-3 mb-2">
-                  <span style={{ color: '#C9A227', fontSize: 16, letterSpacing: 2 }}>
+                  <span style={{ color: '#BC8318', fontSize: 16, letterSpacing: 2 }}>
                     {'★'.repeat(review.rating)}{'☆'.repeat(5 - review.rating)}
                   </span>
                   {review.verified_purchase && (
-                    <span className="tac-label" style={{ fontSize: 9, color: '#C9A227' }}>
+                    <span className="tac-label" style={{ fontSize: 9, color: '#BC8318' }}>
                       VERIFIED PURCHASE
                     </span>
                   )}
@@ -73,7 +73,7 @@ export default async function ReviewsPage() {
 
         <div
           style={{
-            border: '1px solid rgba(201,162,39,0.15)',
+            border: '1px solid rgba(188,131,24,0.15)',
             borderRadius: 6,
             padding: '24px',
           }}

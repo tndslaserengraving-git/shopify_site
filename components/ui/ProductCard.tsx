@@ -36,7 +36,7 @@ export default function ProductCard({ product }: Props) {
       className="product-card rounded-lg overflow-hidden flex flex-col no-underline cursor-pointer"
       style={{
         background: 'rgba(255,255,255,0.03)',
-        border: '1px solid rgba(201,162,39,0.18)',
+        border: '1px solid rgba(188,131,24,0.18)',
         backdropFilter: 'blur(8px)',
       }}
     >
@@ -55,7 +55,7 @@ export default function ProductCard({ product }: Props) {
             className="absolute inset-0 flex flex-col items-center justify-center gap-1"
             style={{
               backgroundImage:
-                'repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(201,162,39,0.04) 10px, rgba(201,162,39,0.04) 11px)',
+                'repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(188,131,24,0.04) 10px, rgba(188,131,24,0.04) 11px)',
             }}
           >
             <span className="font-mono text-white/20" style={{ fontSize: 9 }}>[ no image ]</span>
@@ -67,8 +67,8 @@ export default function ProductCard({ product }: Props) {
           <div
             className="absolute top-2.5 right-2.5"
             style={{
-              background: 'rgba(201,162,39,0.12)',
-              border: '1px solid rgba(201,162,39,0.3)',
+              background: 'rgba(188,131,24,0.12)',
+              border: '1px solid rgba(188,131,24,0.3)',
               borderRadius: 3,
               padding: '2px 7px',
             }}

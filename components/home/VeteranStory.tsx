@@ -11,7 +11,7 @@ export default function VeteranStory() {
   return (
     <section
       className="py-20 px-4 sm:px-6 lg:px-8"
-      style={{ background: '#111214', borderTop: '1px solid rgba(201,162,39,0.12)' }}
+      style={{ background: '#111214', borderTop: '1px solid rgba(188,131,24,0.12)' }}
     >
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
 
@@ -46,9 +46,9 @@ export default function VeteranStory() {
                   style={{
                     width: 20,
                     height: 20,
-                    background: 'rgba(201,162,39,0.1)',
-                    border: '1px solid rgba(201,162,39,0.3)',
-                    color: '#C9A227',
+                    background: 'rgba(188,131,24,0.1)',
+                    border: '1px solid rgba(188,131,24,0.3)',
+                    color: '#BC8318',
                   }}
                 >
                   <Check size={11} aria-hidden="true" />
@@ -67,7 +67,7 @@ export default function VeteranStory() {
             className="bracket-box rounded-lg overflow-hidden"
             style={{
               aspectRatio: '4/5',
-              border: '1px solid rgba(201,162,39,0.15)',
+              border: '1px solid rgba(188,131,24,0.15)',
               position: 'relative',
             }}
           >
@@ -87,7 +87,7 @@ export default function VeteranStory() {
               left: 24,
               right: 24,
               height: 3,
-              background: 'linear-gradient(90deg, #7A5C10, #C9A227, transparent)',
+              background: 'linear-gradient(90deg, #6B4509, #BC8318, transparent)',
             }}
             aria-hidden="true"
           />

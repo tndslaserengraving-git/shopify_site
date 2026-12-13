@@ -16,7 +16,7 @@ export default function GalleryGrid({ images }: Props) {
           key={img.id}
           className="relative break-inside-avoid rounded-md overflow-hidden block"
           role="listitem"
-          style={{ border: '1px solid rgba(201,162,39,0.15)' }}
+          style={{ border: '1px solid rgba(188,131,24,0.15)' }}
         >
           <Image
             src={img.url}

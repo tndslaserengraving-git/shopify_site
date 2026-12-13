@@ -7,13 +7,13 @@ export default function StatsBar() {
   ];
 
   return (
-    <div style={{ borderTop: '1px solid rgba(201,162,39,0.15)', borderBottom: '1px solid rgba(201,162,39,0.15)', background: '#111214' }}>
+    <div style={{ borderTop: '1px solid rgba(188,131,24,0.15)', borderBottom: '1px solid rgba(188,131,24,0.15)', background: '#111214' }}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-4">
         {stats.map((s, i) => (
           <div
             key={s.label}
             className="flex flex-col items-center justify-center py-5 text-center"
-            style={{ borderRight: i < 3 ? '1px solid rgba(201,162,39,0.1)' : 'none' }}
+            style={{ borderRight: i < 3 ? '1px solid rgba(188,131,24,0.1)' : 'none' }}
           >
             <div
               className="gold-text font-heading font-black leading-none mb-1"

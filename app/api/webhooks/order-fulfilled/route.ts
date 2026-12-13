@@ -57,7 +57,7 @@ export async function POST(request: NextRequest) {
             </p>
             <a
               href="${reviewUrl}"
-              style="display: inline-block; background: #C9A227; color: #000; padding: 12px 28px; text-decoration: none; border-radius: 4px; font-weight: bold; letter-spacing: 0.05em; font-size: 14px;"
+              style="display: inline-block; background: #BC8318; color: #000; padding: 12px 28px; text-decoration: none; border-radius: 4px; font-weight: bold; letter-spacing: 0.05em; font-size: 14px;"
             >
               LEAVE A REVIEW
             </a>

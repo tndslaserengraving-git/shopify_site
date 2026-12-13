@@ -43,11 +43,11 @@ export default function BusinessBand() {
             key={title}
             href={href}
             className="bracket-box p-6 rounded-lg no-underline flex flex-col"
-            style={{ background: '#111214', border: '1px solid rgba(201,162,39,0.15)' }}
+            style={{ background: '#111214', border: '1px solid rgba(188,131,24,0.15)' }}
           >
             <div
               className="flex items-center justify-center rounded-full mb-4"
-              style={{ width: 40, height: 40, background: 'rgba(201,162,39,0.1)', border: '1px solid rgba(201,162,39,0.3)', color: '#C9A227' }}
+              style={{ width: 40, height: 40, background: 'rgba(188,131,24,0.1)', border: '1px solid rgba(188,131,24,0.3)', color: '#BC8318' }}
             >
               <Icon size={18} aria-hidden="true" />
             </div>

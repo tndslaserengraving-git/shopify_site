@@ -86,7 +86,7 @@ export default function ReviewSubmitForm() {
               onMouseLeave={() => setHover(0)}
               style={{
                 fontSize: 24,
-                color: star <= (hover || rating) ? '#C9A227' : '#444',
+                color: star <= (hover || rating) ? '#BC8318' : '#444',
                 background: 'none',
                 border: 'none',
                 cursor: 'pointer',
@@ -109,7 +109,7 @@ export default function ReviewSubmitForm() {
           className="font-body text-sm text-white/80 w-full"
           style={{
             background: 'rgba(255,255,255,0.05)',
-            border: '1px solid rgba(201,162,39,0.2)',
+            border: '1px solid rgba(188,131,24,0.2)',
             borderRadius: 4,
             padding: '8px 12px',
           }}
@@ -126,7 +126,7 @@ export default function ReviewSubmitForm() {
           className="font-body text-sm text-white/80 w-full"
           style={{
             background: 'rgba(40,40,40,1)',
-            border: '1px solid rgba(201,162,39,0.2)',
+            border: '1px solid rgba(188,131,24,0.2)',
             borderRadius: 4,
             padding: '8px 12px',
           }}
@@ -148,7 +148,7 @@ export default function ReviewSubmitForm() {
           className="font-body text-sm text-white/80 w-full"
           style={{
             background: 'rgba(255,255,255,0.05)',
-            border: '1px solid rgba(201,162,39,0.2)',
+            border: '1px solid rgba(188,131,24,0.2)',
             borderRadius: 4,
             padding: '8px 12px',
             resize: 'vertical',
@@ -168,7 +168,7 @@ export default function ReviewSubmitForm() {
           className="font-body text-sm text-white/60 w-full"
           style={{
             background: 'rgba(255,255,255,0.05)',
-            border: '1px solid rgba(201,162,39,0.2)',
+            border: '1px solid rgba(188,131,24,0.2)',
             borderRadius: 4,
             padding: '8px 12px',
           }}

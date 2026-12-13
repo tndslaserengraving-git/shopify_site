@@ -10,7 +10,7 @@ interface Props {
 const inputCls =
   'w-full rounded-lg px-4 py-2.5 font-body text-sm text-brand-text bg-white/5 outline-none transition-all duration-150';
 const inputStyle = { border: '1px solid rgba(237,235,230,0.12)' };
-const inputFocusStyle = { border: '1px solid rgba(201,162,39,0.6)', boxShadow: '0 0 0 2px rgba(201,162,39,0.12)' };
+const inputFocusStyle = { border: '1px solid rgba(188,131,24,0.6)', boxShadow: '0 0 0 2px rgba(188,131,24,0.12)' };
 
 export default function Step4Contact({ state, update, submitError }: Props) {
   return (
@@ -31,7 +31,7 @@ export default function Step4Contact({ state, update, submitError }: Props) {
       {/* Name */}
       <div>
         <label htmlFor="name" className="font-body font-semibold text-brand-text text-sm block mb-1.5">
-          Full Name <span style={{ color: '#C9A227' }}>*</span>
+          Full Name <span style={{ color: '#BC8318' }}>*</span>
         </label>
         <input
           id="name"
@@ -49,7 +49,7 @@ export default function Step4Contact({ state, update, submitError }: Props) {
       {/* Email */}
       <div>
         <label htmlFor="email" className="font-body font-semibold text-brand-text text-sm block mb-1.5">
-          Email <span style={{ color: '#C9A227' }}>*</span>
+          Email <span style={{ color: '#BC8318' }}>*</span>
         </label>
         <input
           id="email"
@@ -95,7 +95,7 @@ export default function Step4Contact({ state, update, submitError }: Props) {
               className="px-5 py-2 rounded-lg font-body text-sm font-semibold capitalize transition-all duration-150 cursor-pointer"
               style={
                 state.contactMethod === method
-                  ? { border: '2px solid #C9A227', background: 'rgba(201,162,39,0.07)', color: '#EDEBE6' }
+                  ? { border: '2px solid #BC8318', background: 'rgba(188,131,24,0.07)', color: '#EDEBE6' }
                   : { border: '2px solid rgba(237,235,230,0.08)', background: 'transparent', color: 'rgba(237,235,230,0.4)' }
               }
             >
@@ -110,13 +110,13 @@ export default function Step4Contact({ state, update, submitError }: Props) {
         <div
           role="alert"
           className="p-4 rounded-lg"
-          style={{ background: 'rgba(201,162,39,0.07)', border: '1px solid rgba(201,162,39,0.25)' }}
+          style={{ background: 'rgba(188,131,24,0.07)', border: '1px solid rgba(188,131,24,0.25)' }}
         >
-          <p className="font-body text-sm" style={{ color: '#EDD56A' }}>{submitError}</p>
+          <p className="font-body text-sm" style={{ color: '#E9B54A' }}>{submitError}</p>
           <a
             href="mailto:topnotchdesignstudio@email.com"
             className="font-body text-xs underline mt-1 block transition-colors"
-            style={{ color: '#C9A227' }}
+            style={{ color: '#BC8318' }}
           >
             Or email us directly
           </a>

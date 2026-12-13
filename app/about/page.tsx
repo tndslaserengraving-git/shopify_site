@@ -13,7 +13,7 @@ export default function AboutPage() {
       {/* Hero card */}
       <div
         className="rounded-xl p-8 sm:p-12 mb-12 relative overflow-hidden"
-        style={{ background: '#111214', border: '1px solid rgba(201,162,39,0.15)' }}
+        style={{ background: '#111214', border: '1px solid rgba(188,131,24,0.15)' }}
       >
         {/* Diagonal accent lines */}
         <div
@@ -21,7 +21,7 @@ export default function AboutPage() {
           style={{
             opacity: 0.04,
             backgroundImage:
-              'repeating-linear-gradient(60deg, transparent, transparent 40px, rgba(201,162,39,0.8) 40px, rgba(201,162,39,0.8) 41px)',
+              'repeating-linear-gradient(60deg, transparent, transparent 40px, rgba(188,131,24,0.8) 40px, rgba(188,131,24,0.8) 41px)',
           }}
           aria-hidden="true"
         />
@@ -64,12 +64,12 @@ export default function AboutPage() {
           <div
             key={title}
             className="text-center p-6 rounded-lg"
-            style={{ background: '#111214', border: '1px solid rgba(201,162,39,0.12)' }}
+            style={{ background: '#111214', border: '1px solid rgba(188,131,24,0.12)' }}
           >
             <Icon
               size={26}
               aria-hidden="true"
-              style={{ color: '#C9A227', margin: '0 auto 12px' }}
+              style={{ color: '#BC8318', margin: '0 auto 12px' }}
             />
             <h3 className="font-heading font-bold text-brand-text text-base mb-2">{title}</h3>
             <p className="font-body text-white/45 text-sm leading-relaxed">{body}</p>

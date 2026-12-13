@@ -88,9 +88,9 @@ export default function OrderWizard({ initialProductType }: Props) {
         <div
           className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6"
           style={{
-            background: 'rgba(201,162,39,0.1)',
-            border: '1px solid rgba(201,162,39,0.3)',
-            color: '#C9A227',
+            background: 'rgba(188,131,24,0.1)',
+            border: '1px solid rgba(188,131,24,0.3)',
+            color: '#BC8318',
           }}
         >
           <Check size={28} aria-hidden="true" />
@@ -108,7 +108,7 @@ export default function OrderWizard({ initialProductType }: Props) {
         <Link
           href="/shop"
           className="font-body font-semibold text-sm transition-colors duration-150"
-          style={{ color: '#C9A227', textDecoration: 'underline' }}
+          style={{ color: '#BC8318', textDecoration: 'underline' }}
         >
           Browse the shop while you wait →
         </Link>
@@ -131,7 +131,7 @@ export default function OrderWizard({ initialProductType }: Props) {
                 fontSize: 10,
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: i + 1 <= state.step ? '#C9A227' : 'rgba(237,235,230,0.2)',
+                color: i + 1 <= state.step ? '#BC8318' : 'rgba(237,235,230,0.2)',
               }}
             >
               {label}
@@ -151,7 +151,7 @@ export default function OrderWizard({ initialProductType }: Props) {
             className="h-full rounded-full transition-all duration-400"
             style={{
               width: `${progress}%`,
-              background: 'linear-gradient(90deg, #7A5C10, #C9A227 50%, #EDD56A)',
+              background: 'linear-gradient(90deg, #6B4509, #BC8318 50%, #E9B54A)',
             }}
           />
         </div>

@@ -131,7 +131,7 @@ export default function AdminGalleryPage() {
 
   const inputStyle: React.CSSProperties = {
     background: 'rgba(255,255,255,0.05)',
-    border: '1px solid rgba(201,162,39,0.2)',
+    border: '1px solid rgba(188,131,24,0.2)',
     borderRadius: 4,
     padding: '8px 12px',
     color: 'rgba(255,255,255,0.8)',
@@ -176,7 +176,7 @@ export default function AdminGalleryPage() {
           <div className="flex flex-col gap-10">
 
             {/* Upload form */}
-            <div style={{ border: '1px solid rgba(201,162,39,0.2)', borderRadius: 8, padding: '24px' }}>
+            <div style={{ border: '1px solid rgba(188,131,24,0.2)', borderRadius: 8, padding: '24px' }}>
               <h2 className="font-heading font-bold text-brand-text mb-6" style={{ fontSize: 16 }}>
                 Add Photo
               </h2>
@@ -252,7 +252,7 @@ export default function AdminGalleryPage() {
                   {images.map((img) => (
                     <div
                       key={img.id}
-                      style={{ border: '1px solid rgba(201,162,39,0.15)', borderRadius: 6, overflow: 'hidden', position: 'relative' }}
+                      style={{ border: '1px solid rgba(188,131,24,0.15)', borderRadius: 6, overflow: 'hidden', position: 'relative' }}
                     >
                       <div style={{ position: 'relative', aspectRatio: '1', background: '#111' }}>
                         <Image

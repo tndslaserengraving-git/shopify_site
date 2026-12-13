@@ -8,16 +8,16 @@
   --color-surface: #181A1C;
 
   /* Gold system — replaces flat patriot-red */
-  --color-gold: #C9A227;
-  --color-gold-light: #EDD56A;
-  --color-gold-dark: #7A5C10;
-  --color-gold-muted: rgba(201, 162, 39, 0.12);
+  --color-gold: #BC8318;
+  --color-gold-light: #E9B54A;
+  --color-gold-dark: #6B4509;
+  --color-gold-muted: rgba(188, 131, 24, 0.12);
 
   /* Keep patriot-red alias pointing to gold for backward compat */
-  --color-patriot-red: #C9A227;
-  --color-patriot-red-dark: #A8871F;
+  --color-patriot-red: #BC8318;
+  --color-patriot-red-dark: #9C6C12;
 
-  --color-steel: #EDD56A;
+  --color-steel: #E9B54A;
 
   --color-brand-bg: #0A0A0B;
   --color-brand-text: #EDEBE6;
@@ -28,16 +28,16 @@
 
 /* ── Shorthand aliases so var(--gold) works in custom CSS classes ─────────── */
 :root {
-  --gold:       #C9A227;
-  --gold-light: #EDD56A;
-  --gold-dark:  #7A5C10;
-  --gold-muted: rgba(201, 162, 39, 0.12);
+  --gold:       #BC8318;
+  --gold-light: #E9B54A;
+  --gold-dark:  #6B4509;
+  --gold-muted: rgba(188, 131, 24, 0.12);
   --bg:         #0A0A0B;
   --surface:    #111214;
   --text:       #EDEBE6;
   --text-muted: rgba(237, 235, 230, 0.45);
   --text-dim:   rgba(237, 235, 230, 0.25);
-  --border:     rgba(201, 162, 39, 0.18);
+  --border:     rgba(188, 131, 24, 0.18);
 }
 
 body {
@@ -49,14 +49,14 @@ body {
 
 /* ── Metallic gold text ─────────────────────────────────────────────────────── */
 .gold-text {
-  background: linear-gradient(135deg, #7A5C10 0%, #C9A227 30%, #EDD56A 50%, #C9A227 70%, #7A5C10 100%);
+  background: linear-gradient(135deg, #6B4509 0%, #BC8318 30%, #E9B54A 50%, #BC8318 70%, #6B4509 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
 .gold-shimmer {
-  background: linear-gradient(90deg, #7A5C10 0%, #C9A227 25%, #EDD56A 50%, #C9A227 75%, #7A5C10 100%);
+  background: linear-gradient(90deg, #6B4509 0%, #BC8318 25%, #E9B54A 50%, #BC8318 75%, #6B4509 100%);
   background-size: 200% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -76,14 +76,14 @@ body {
   font-size: 10px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: #C9A227;
+  color: #BC8318;
 }
 
 /* ── Section rule ───────────────────────────────────────────────────────────── */
 .section-rule {
   width: 40px;
   height: 2px;
-  background: linear-gradient(90deg, #C9A227, transparent);
+  background: linear-gradient(90deg, #BC8318, transparent);
   margin-bottom: 10px;
 }
 
@@ -97,7 +97,7 @@ body {
   position: absolute;
   width: 18px;
   height: 18px;
-  border-color: rgba(201, 162, 39, 0.5);
+  border-color: rgba(188, 131, 24, 0.5);
   border-style: solid;
 }
 .bracket-box::before {
@@ -129,7 +129,7 @@ body {
   right: 0;
   bottom: -2px;
   height: 1px;
-  background: #C9A227;
+  background: #BC8318;
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.2s ease;
@@ -152,8 +152,8 @@ body {
   letter-spacing: 0.06em;
   color: #0A0A0B;
   text-decoration: none;
-  background: linear-gradient(135deg, #8B6914, #C9A227 40%, #EDD56A 55%, #C9A227 70%, #8B6914);
-  box-shadow: 0 2px 20px rgba(201, 162, 39, 0.3);
+  background: linear-gradient(135deg, #865A0E, #BC8318 40%, #E9B54A 55%, #BC8318 70%, #865A0E);
+  box-shadow: 0 2px 20px rgba(188, 131, 24, 0.3);
   padding: 12px 24px;
   border-radius: 3px;
   border: none;
@@ -161,7 +161,7 @@ body {
   transition: box-shadow 0.15s, opacity 0.15s;
 }
 .btn-gold:hover {
-  box-shadow: 0 4px 28px rgba(201, 162, 39, 0.45);
+  box-shadow: 0 4px 28px rgba(188, 131, 24, 0.45);
   opacity: 0.95;
 }
 
@@ -176,15 +176,15 @@ body {
   color: #EDEBE6;
   text-decoration: none;
   background: transparent;
-  border: 1px solid rgba(201, 162, 39, 0.4);
+  border: 1px solid rgba(188, 131, 24, 0.4);
   padding: 12px 24px;
   border-radius: 3px;
   cursor: pointer;
   transition: border-color 0.15s, color 0.15s;
 }
 .btn-outline:hover {
-  border-color: #C9A227;
-  color: #EDD56A;
+  border-color: #BC8318;
+  color: #E9B54A;
 }
 
 /* ── Product card hover ─────────────────────────────────────────────────────── */
@@ -193,8 +193,8 @@ body {
 }
 .product-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 12px 40px rgba(201, 162, 39, 0.12);
-  border-color: rgba(201, 162, 39, 0.45) !important;
+  box-shadow: 0 12px 40px rgba(188, 131, 24, 0.12);
+  border-color: rgba(188, 131, 24, 0.45) !important;
 }
 
 /* ── Gallery hover ──────────────────────────────────────────────────────────── */
@@ -215,4 +215,4 @@ body {
 /* ── Scrollbar ──────────────────────────────────────────────────────────────── */
 ::-webkit-scrollbar { width: 6px; }
 ::-webkit-scrollbar-track { background: #0A0A0B; }
-::-webkit-scrollbar-thumb { background: #7A5C10; border-radius: 3px; }
+::-webkit-scrollbar-thumb { background: #6B4509; border-radius: 3px; }

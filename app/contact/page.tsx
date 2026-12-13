@@ -50,22 +50,22 @@ export default function ContactPage() {
             className="group flex items-center gap-4 p-5 rounded-lg transition-all duration-150 no-underline"
             style={{
               background: '#111214',
-              border: '1px solid rgba(201,162,39,0.15)',
+              border: '1px solid rgba(188,131,24,0.15)',
             }}
             onMouseEnter={(e) => {
-              (e.currentTarget as HTMLElement).style.borderColor = 'rgba(201,162,39,0.4)';
+              (e.currentTarget as HTMLElement).style.borderColor = 'rgba(188,131,24,0.4)';
             }}
             onMouseLeave={(e) => {
-              (e.currentTarget as HTMLElement).style.borderColor = 'rgba(201,162,39,0.15)';
+              (e.currentTarget as HTMLElement).style.borderColor = 'rgba(188,131,24,0.15)';
             }}
           >
             <div
               className="flex-shrink-0 flex items-center justify-center rounded-md"
               style={{
                 width: 40, height: 40,
-                background: 'rgba(201,162,39,0.1)',
-                border: '1px solid rgba(201,162,39,0.2)',
-                color: '#C9A227',
+                background: 'rgba(188,131,24,0.1)',
+                border: '1px solid rgba(188,131,24,0.2)',
+                color: '#BC8318',
               }}
             >
               <Icon size={18} aria-hidden="true" />
@@ -86,7 +86,7 @@ export default function ContactPage() {
       {/* CTA */}
       <div
         className="p-6 rounded-lg text-center"
-        style={{ background: '#111214', border: '1px solid rgba(201,162,39,0.15)' }}
+        style={{ background: '#111214', border: '1px solid rgba(188,131,24,0.15)' }}
       >
         <span className="tac-label block mb-2">Ready to order?</span>
         <p className="font-body text-white/55 text-sm mb-5">

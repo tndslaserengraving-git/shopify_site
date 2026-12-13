@@ -29,7 +29,7 @@ export default function ProductGrid({ products, collections }: Props) {
             style={
               activeCollection === null
                 ? {
-                    background: 'linear-gradient(135deg, #8B6914, #C9A227 40%, #EDD56A 55%, #C9A227 70%, #8B6914)',
+                    background: 'linear-gradient(135deg, #865A0E, #BC8318 40%, #E9B54A 55%, #BC8318 70%, #865A0E)',
                     color: '#0A0A0B',
                     border: '1px solid transparent',
                     letterSpacing: '0.06em',
@@ -37,7 +37,7 @@ export default function ProductGrid({ products, collections }: Props) {
                 : {
                     background: 'transparent',
                     color: 'rgba(237,235,230,0.45)',
-                    border: '1px solid rgba(201,162,39,0.2)',
+                    border: '1px solid rgba(188,131,24,0.2)',
                     letterSpacing: '0.06em',
                   }
             }
@@ -52,7 +52,7 @@ export default function ProductGrid({ products, collections }: Props) {
               style={
                 activeCollection === c.id
                   ? {
-                      background: 'linear-gradient(135deg, #8B6914, #C9A227 40%, #EDD56A 55%, #C9A227 70%, #8B6914)',
+                      background: 'linear-gradient(135deg, #865A0E, #BC8318 40%, #E9B54A 55%, #BC8318 70%, #865A0E)',
                       color: '#0A0A0B',
                       border: '1px solid transparent',
                       letterSpacing: '0.06em',
@@ -60,7 +60,7 @@ export default function ProductGrid({ products, collections }: Props) {
                   : {
                       background: 'transparent',
                       color: 'rgba(237,235,230,0.45)',
-                      border: '1px solid rgba(201,162,39,0.2)',
+                      border: '1px solid rgba(188,131,24,0.2)',
                       letterSpacing: '0.06em',
                     }
               }

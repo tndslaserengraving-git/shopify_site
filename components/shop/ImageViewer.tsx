@@ -29,7 +29,7 @@ export default function ImageViewer({ images, title, activeIndex, onActiveChange
     <div>
       <div
         className="relative aspect-square rounded-xl overflow-hidden"
-        style={{ border: '1px solid rgba(201,162,39,0.18)' }}
+        style={{ border: '1px solid rgba(188,131,24,0.18)' }}
       >
         <Image
           src={images[safeActive].url}
@@ -49,8 +49,8 @@ export default function ImageViewer({ images, title, activeIndex, onActiveChange
               className="relative w-16 h-16 flex-shrink-0 rounded-md overflow-hidden focus:outline-none"
               style={{
                 border: i === safeActive
-                  ? '2px solid rgba(201,162,39,0.8)'
-                  : '1px solid rgba(201,162,39,0.15)',
+                  ? '2px solid rgba(188,131,24,0.8)'
+                  : '1px solid rgba(188,131,24,0.15)',
               }}
               aria-label={`View image ${i + 1}`}
             >

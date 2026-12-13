@@ -37,7 +37,7 @@ export default function ProcessSteps() {
             className="relative p-8 rounded-lg"
             style={{
               background: '#111214',
-              border: '1px solid rgba(201,162,39,0.15)',
+              border: '1px solid rgba(188,131,24,0.15)',
             }}
           >
             {/* Connector line (desktop only, after steps 1 and 2) */}
@@ -48,7 +48,7 @@ export default function ProcessSteps() {
                   left: 'calc(100% + 2px)',
                   width: 'calc(100% - 4px)',
                   height: 1,
-                  background: 'linear-gradient(90deg, rgba(201,162,39,0.35), transparent)',
+                  background: 'linear-gradient(90deg, rgba(188,131,24,0.35), transparent)',
                   zIndex: 0,
                 }}
                 aria-hidden="true"

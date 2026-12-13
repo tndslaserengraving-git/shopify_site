@@ -16,10 +16,10 @@ export default function VeteranBadge({ className = '', size = 'md' }: Props) {
         fontSize: textSize,
         letterSpacing: '0.18em',
         textTransform: 'uppercase',
-        color: '#C9A227',
+        color: '#BC8318',
       }}
     >
-      <Shield size={iconSize} style={{ color: '#C9A227' }} aria-hidden="true" />
+      <Shield size={iconSize} style={{ color: '#BC8318' }} aria-hidden="true" />
       Veteran-Owned &amp; Operated
     </span>
   );

@@ -77,7 +77,7 @@ export default function AdminReviewsPage() {
               className="font-body text-sm text-white/80"
               style={{
                 background: 'rgba(255,255,255,0.05)',
-                border: '1px solid rgba(201,162,39,0.2)',
+                border: '1px solid rgba(188,131,24,0.2)',
                 borderRadius: 4,
                 padding: '8px 12px',
               }}
@@ -104,14 +104,14 @@ export default function AdminReviewsPage() {
               <div
                 key={review.id}
                 style={{
-                  border: '1px solid rgba(201,162,39,0.15)',
+                  border: '1px solid rgba(188,131,24,0.15)',
                   borderRadius: 6,
                   padding: '16px 20px',
                   background: 'rgba(255,255,255,0.02)',
                 }}
               >
                 <div className="flex items-center gap-3 mb-1">
-                  <span style={{ color: '#C9A227', fontSize: 14 }}>
+                  <span style={{ color: '#BC8318', fontSize: 14 }}>
                     {'★'.repeat(review.rating)}{'☆'.repeat(5 - review.rating)}
                   </span>
                   <span className="font-body text-white/40 text-xs">{review.product_handle}</span>

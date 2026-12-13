@@ -30,13 +30,13 @@ export default function Header() {
       className="sticky top-0 z-40 transition-all duration-300"
       style={{
         background: scrolled ? 'rgba(10,10,11,0.95)' : '#0A0A0B',
-        borderBottom: scrolled ? '1px solid rgba(201,162,39,0.15)' : '1px solid transparent',
+        borderBottom: scrolled ? '1px solid rgba(188,131,24,0.15)' : '1px solid transparent',
         backdropFilter: scrolled ? 'blur(12px)' : 'none',
         WebkitBackdropFilter: scrolled ? 'blur(12px)' : 'none',
       }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-24">
+        <div className="flex items-center justify-between h-20">
 
           {/* Logo */}
           <Link href="/" className="flex items-center no-underline">
@@ -46,7 +46,7 @@ export default function Header() {
               alt="TNDS Laser Engraving"
               width={665}
               height={447}
-              style={{ height: 76, width: 'auto' }}
+              style={{ height: 64, width: 'auto' }}
             />
           </Link>
 

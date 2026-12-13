@@ -54,7 +54,7 @@ export default async function GalleryTeaser() {
               className="gallery-img-wrap relative rounded-md overflow-hidden no-underline"
               style={{
                 aspectRatio: '1',
-                border: '1px solid rgba(201,162,39,0.15)',
+                border: '1px solid rgba(188,131,24,0.15)',
                 background: '#111214',
                 display: 'block',
               }}
@@ -70,7 +70,7 @@ export default async function GalleryTeaser() {
                 className="gallery-overlay absolute inset-0 flex items-center justify-center"
                 style={{ background: 'rgba(10,10,11,0.55)' }}
               >
-                <span className="tac-label" style={{ color: '#EDD56A' }}>View</span>
+                <span className="tac-label" style={{ color: '#E9B54A' }}>View</span>
               </div>
             </Link>
           ))}

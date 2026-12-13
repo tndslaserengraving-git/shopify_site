@@ -11,7 +11,7 @@ interface Props {
 const inputCls =
   'w-full rounded-lg px-4 py-2.5 font-body text-sm text-brand-text bg-white/5 outline-none transition-all duration-150';
 const inputStyle = { border: '1px solid rgba(237,235,230,0.12)' };
-const inputFocusStyle = { border: '1px solid rgba(201,162,39,0.6)', boxShadow: '0 0 0 2px rgba(201,162,39,0.12)' };
+const inputFocusStyle = { border: '1px solid rgba(188,131,24,0.6)', boxShadow: '0 0 0 2px rgba(188,131,24,0.12)' };
 
 export default function Step3Reference({ state, update }: Props) {
   const inputRef = useRef<HTMLInputElement>(null);
@@ -50,16 +50,16 @@ export default function Step3Reference({ state, update }: Props) {
           }}
           className="rounded-lg p-8 text-center cursor-pointer transition-all duration-150"
           style={{
-            border: '2px dashed rgba(201,162,39,0.2)',
-            background: 'rgba(201,162,39,0.03)',
+            border: '2px dashed rgba(188,131,24,0.2)',
+            background: 'rgba(188,131,24,0.03)',
           }}
           onMouseEnter={(e) => {
-            (e.currentTarget as HTMLElement).style.borderColor = 'rgba(201,162,39,0.4)';
-            (e.currentTarget as HTMLElement).style.background = 'rgba(201,162,39,0.06)';
+            (e.currentTarget as HTMLElement).style.borderColor = 'rgba(188,131,24,0.4)';
+            (e.currentTarget as HTMLElement).style.background = 'rgba(188,131,24,0.06)';
           }}
           onMouseLeave={(e) => {
-            (e.currentTarget as HTMLElement).style.borderColor = 'rgba(201,162,39,0.2)';
-            (e.currentTarget as HTMLElement).style.background = 'rgba(201,162,39,0.03)';
+            (e.currentTarget as HTMLElement).style.borderColor = 'rgba(188,131,24,0.2)';
+            (e.currentTarget as HTMLElement).style.background = 'rgba(188,131,24,0.03)';
           }}
         >
           {state.referenceImage ? (
@@ -73,9 +73,9 @@ export default function Step3Reference({ state, update }: Props) {
                   update({ referenceImage: null });
                 }}
                 className="cursor-pointer transition-colors duration-150"
-                style={{ color: '#C9A227' }}
-                onMouseEnter={(e) => (e.currentTarget.style.color = '#EDD56A')}
-                onMouseLeave={(e) => (e.currentTarget.style.color = '#C9A227')}
+                style={{ color: '#BC8318' }}
+                onMouseEnter={(e) => (e.currentTarget.style.color = '#E9B54A')}
+                onMouseLeave={(e) => (e.currentTarget.style.color = '#BC8318')}
                 aria-label="Remove file"
               >
                 <X size={16} />
@@ -86,12 +86,12 @@ export default function Step3Reference({ state, update }: Props) {
               <Upload
                 className="mx-auto mb-2"
                 size={26}
-                style={{ color: 'rgba(201,162,39,0.4)' }}
+                style={{ color: 'rgba(188,131,24,0.4)' }}
                 aria-hidden="true"
               />
               <p className="font-body text-sm text-white/45">
                 Drag &amp; drop or{' '}
-                <span style={{ color: '#C9A227', textDecoration: 'underline' }}>browse</span>
+                <span style={{ color: '#BC8318', textDecoration: 'underline' }}>browse</span>
               </p>
               <p className="font-body text-xs text-white/25 mt-1">
                 JPG, PNG, SVG, PDF up to 10MB

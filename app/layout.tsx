@@ -24,6 +24,8 @@ export const metadata: Metadata = {
     siteName: 'TNDS Laser Engraving',
     images: [{ url: '/tnds-logo-new.jpg' }],
   },
+  // Google Search Console / Business Profile ownership check. Keep this.
+  verification: { google: 'cP54zio1yGafRLB6wiE4zxMKEajZWtLuB1oVrS10a8M' },
 };
 
 // Tells Google who the business is and where it serves (shows up in local search).

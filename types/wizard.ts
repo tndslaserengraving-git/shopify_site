@@ -4,6 +4,7 @@ export type ProductType =
   | 'granite'
   | 'acrylic'
   | 'wine-caddy'
+  | 'business-bulk'
   | 'other';
 
 export type Material = 'wood' | 'slate' | 'acrylic' | 'glass' | 'metal';
@@ -48,6 +49,7 @@ export const PRODUCT_TYPE_LABELS: Record<ProductType, string> = {
   granite: 'Granite Cutting Board',
   acrylic: 'Acrylic',
   'wine-caddy': 'Wine Caddy',
+  'business-bulk': 'Business / Bulk Order',
   other: 'Custom / Other',
 };
 
@@ -65,5 +67,6 @@ export const SIZE_OPTIONS: Record<ProductType, string[]> = {
   granite: ['8×10"', '12×16"', 'Custom'],
   acrylic: ['4×6"', '8×10"', '12×16"', 'Custom'],
   'wine-caddy': ['Single Bottle', '2-Bottle', '3-Bottle', 'Custom'],
+  'business-bulk': ['10–24 pieces', '25–49 pieces', '50–99 pieces', '100+ pieces', 'Not sure yet'],
   other: ['Custom'],
 };

@@ -6,6 +6,7 @@ import { Menu, X } from 'lucide-react';
 
 const NAV = [
   { href: '/shop', label: 'Shop' },
+  { href: '/business', label: 'For Business' },
   { href: '/gallery', label: 'Gallery' },
   { href: '/videos', label: 'Videos' },
   { href: '/reviews', label: 'Reviews' },
@@ -42,7 +43,7 @@ export default function Header() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/TNDS-logo-horizontal.svg"
-              alt="Top Notch Design Studio"
+              alt="TNDS Laser Engraving"
               style={{ height: 88, width: 'auto' }}
             />
           </Link>

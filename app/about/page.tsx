@@ -1,6 +1,11 @@
 import { Shield, Star, Award } from 'lucide-react';
 import VeteranBadge from '@/components/ui/VeteranBadge';
 
+export const metadata = {
+  title: 'About',
+  description: 'Meet TNDS Laser Engraving, a veteran-owned laser engraving studio in St. Augustine, FL.',
+};
+
 export default function AboutPage() {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
@@ -30,7 +35,7 @@ export default function AboutPage() {
             <span className="gold-text">Crafted with Pride.</span>
           </h1>
           <p className="font-body text-white/60 text-lg leading-relaxed max-w-2xl">
-            Top Notch Design Studio was founded by a U.S. military veteran determined
+            TNDS Laser Engraving was founded by a U.S. military veteran determined
             to bring the same precision, discipline, and commitment to excellence from
             service into every laser-engraved piece we create.
           </p>
@@ -89,9 +94,11 @@ export default function AboutPage() {
             and then a business built around creating meaningful, personalized pieces.
           </p>
           <p>
-            Based in the United States, Top Notch Design Studio specializes in custom laser
-            engraving on wood, slate, acrylic, glass, and metal. We work with individuals,
-            families, and businesses to create pieces that last a lifetime.
+            Based in St. Augustine, Florida, TNDS Laser Engraving (Top Notch Design Studio)
+            specializes in custom laser engraving on wood, slate, acrylic, glass, leather, and
+            metal. We work with individuals, families, and businesses across St. Johns County,
+            Jacksonville, and Northeast Florida, and you&apos;ll find us at local markets
+            throughout the year.
           </p>
           <p>
             Whether you need a wedding gift, a set of branded business cards, or a

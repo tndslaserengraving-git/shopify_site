@@ -1,7 +1,7 @@
 'use client';
 import { useState } from 'react';
 import type { WizardState, ProductType } from '@/types/wizard';
-import { initialWizardState } from '@/types/wizard';
+import { initialWizardState, PRODUCT_TYPE_LABELS } from '@/types/wizard';
 import Step1ProductType from './steps/Step1ProductType';
 import Step2Details from './steps/Step2Details';
 import Step3Reference from './steps/Step3Reference';
@@ -20,7 +20,7 @@ function canAdvance(state: WizardState): boolean {
   return false;
 }
 
-const VALID_TYPES: ProductType[] = ['cutting-board', 'business-cards', 'granite', 'acrylic', 'wine-caddy', 'other'];
+const VALID_TYPES = Object.keys(PRODUCT_TYPE_LABELS) as ProductType[];
 
 interface Props {
   initialProductType?: string;

@@ -1,7 +1,8 @@
 import OrderWizard from '@/components/custom-order/OrderWizard';
 
 export const metadata = {
-  title: 'Custom Order | Top Notch Design Studio',
+  title: 'Custom Order',
+  description: 'Request a custom laser engraving quote from TNDS Laser Engraving in St. Augustine, FL. Gifts, your own items, and bulk business orders. Quote within 24 hours.',
 };
 
 interface Props {

@@ -67,7 +67,7 @@ export default async function Hero() {
             {/* Veteran label */}
             <div className="flex items-center gap-2 mb-6" style={{ color: '#C9A227' }}>
               {STAR}
-              <span className="tac-label">Veteran-Owned &amp; Operated</span>
+              <span className="tac-label">Veteran-Owned · St. Augustine, FL</span>
               {STAR}
             </div>
 
@@ -82,19 +82,27 @@ export default async function Hero() {
             </h1>
 
             <p className="font-body text-white/60 text-lg max-w-xl mb-9 leading-relaxed">
-              Custom laser engraving on wood, slate, acrylic, glass, and metal.
-              Every piece made with military precision and American pride.
+              Personalized gifts, engraving on the things you already own, and branded gifts
+              for your business, on wood, slate, acrylic, glass, leather, and metal. Every
+              piece made with military precision and American pride.
             </p>
 
             {/* CTAs */}
-            <div className="flex flex-wrap gap-3 mb-10">
+            <div className="flex flex-wrap gap-3 mb-5">
               <Link href="/custom-order" className="btn-gold">
                 Start Custom Order <ArrowRight size={16} aria-hidden="true" />
               </Link>
               <Link href="/shop" className="btn-outline">
-                Browse Products
+                Shop Gifts
               </Link>
             </div>
+            <Link
+              href="/business"
+              className="font-body font-bold text-gold hover:text-gold-light transition-colors inline-flex items-center gap-1.5 no-underline mb-10"
+              style={{ fontSize: 13, letterSpacing: '0.04em' }}
+            >
+              Ordering for a business? Client &amp; employee gifts, bulk orders <ArrowRight size={14} aria-hidden="true" />
+            </Link>
 
             {/* Inline trust signals */}
             <div

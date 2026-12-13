@@ -9,7 +9,7 @@ function LogoMark({ size = 36 }: { size?: number }) {
       height={size}
       viewBox="0 0 500 500"
       xmlns="http://www.w3.org/2000/svg"
-      aria-label="Top Notch Design Studio"
+      aria-label="TNDS Laser Engraving"
     >
       <defs>
         <linearGradient id="fGold" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -51,10 +51,10 @@ export default function Footer() {
                   className="font-heading font-black text-brand-text"
                   style={{ fontSize: 12, letterSpacing: '0.1em' }}
                 >
-                  TOP NOTCH
+                  TNDS
                 </div>
                 <div className="tac-label" style={{ fontSize: 8, letterSpacing: '0.28em', marginTop: 1 }}>
-                  DESIGN STUDIO
+                  LASER ENGRAVING
                 </div>
               </div>
             </div>
@@ -63,8 +63,15 @@ export default function Footer() {
               <span className="tac-label" style={{ fontSize: 9 }}>Veteran-Owned &amp; Operated</span>
             </div>
             <p className="font-body text-white/40 text-sm leading-relaxed">
-              Precision laser engraving. Every piece crafted with care and military precision.
+              Precision laser engraving from St. Augustine, FL, for gifts, your own items, and
+              businesses across St. Johns County and Jacksonville.
             </p>
+            <a
+              href="mailto:tndslaserengraving@gmail.com"
+              className="font-body text-sm text-white/55 hover:text-gold-light transition-colors duration-150 no-underline inline-block mt-3"
+            >
+              tndslaserengraving@gmail.com
+            </a>
           </div>
 
           {/* Quick links */}
@@ -74,6 +81,7 @@ export default function Footer() {
               {[
                 ['/shop', 'Shop'],
                 ['/custom-order', 'Custom Orders'],
+                ['/business', 'For Business'],
                 ['/gallery', 'Gallery'],
                 ['/videos', 'Videos'],
                 ['/reviews', 'Reviews'],
@@ -128,7 +136,7 @@ export default function Footer() {
           className="font-body text-center text-xs text-white/25 pt-6"
           style={{ borderTop: '1px solid rgba(237,235,230,0.06)' }}
         >
-          © {new Date().getFullYear()} Top Notch Design Studio. All rights reserved.
+          © {new Date().getFullYear()} TNDS Laser Engraving · St. Augustine, FL. All rights reserved.
         </div>
       </div>
     </footer>

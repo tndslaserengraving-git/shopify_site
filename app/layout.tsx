@@ -10,17 +10,39 @@ const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
   ? `https://${process.env.VERCEL_URL}`
   : 'http://localhost:3000';
 
+const SITE_TITLE = 'TNDS Laser Engraving | Veteran-Owned Custom Engraving in St. Augustine, FL';
+const SITE_DESCRIPTION =
+  'Veteran-owned laser engraving in St. Augustine, FL. Personalized gifts, engraving on items you bring, and branded client and employee gifts for businesses across St. Johns County and Jacksonville.';
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: 'Top Notch Design Studio | Veteran-Owned Laser Engraving',
-  description:
-    'Custom laser engraving by a veteran-owned studio. Cutting boards, business cards, granite, and more.',
+  title: { default: SITE_TITLE, template: '%s | TNDS Laser Engraving' },
+  description: SITE_DESCRIPTION,
   openGraph: {
-    title: 'Top Notch Design Studio | Veteran-Owned Laser Engraving',
-    description:
-      'Custom laser engraving by a veteran-owned studio. Cutting boards, business cards, granite, and more.',
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    siteName: 'TNDS Laser Engraving',
     images: [{ url: '/tnds-logo-new.jpg' }],
   },
+};
+
+// Tells Google who the business is and where it serves (shows up in local search).
+const BUSINESS_JSON_LD = {
+  '@context': 'https://schema.org',
+  '@type': 'LocalBusiness',
+  name: 'TNDS Laser Engraving',
+  alternateName: 'Top Notch Design Studio',
+  description: SITE_DESCRIPTION,
+  url: 'https://tndslaserengraving.com',
+  image: 'https://tndslaserengraving.com/tnds-logo-new.jpg',
+  email: 'tndslaserengraving@gmail.com',
+  address: { '@type': 'PostalAddress', addressLocality: 'St. Augustine', addressRegion: 'FL', addressCountry: 'US' },
+  areaServed: ['St. Augustine, FL', 'St. Johns County, FL', 'Jacksonville, FL', 'Duval County, FL', 'Northeast Florida'],
+  sameAs: [
+    'https://www.instagram.com/tndslaserengraving',
+    'https://www.youtube.com/@TNDSLaserEngraving',
+    'https://www.tiktok.com/@tnds.laser.engrav',
+  ],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -36,6 +58,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body>
+        <script
+          type="application/ld+json"
+          // eslint-disable-next-line react/no-danger
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(BUSINESS_JSON_LD) }}
+        />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-1XKTDW0S6E" strategy="afterInteractive" />
         <Script id="ga4-init" strategy="afterInteractive">{`
           window.dataLayer = window.dataLayer || [];

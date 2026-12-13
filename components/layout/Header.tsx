@@ -42,9 +42,11 @@ export default function Header() {
           <Link href="/" className="flex items-center no-underline">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/TNDS-logo-horizontal.svg"
+              src="/tnds-logo.png"
               alt="TNDS Laser Engraving"
-              style={{ height: 88, width: 'auto' }}
+              width={665}
+              height={447}
+              style={{ height: 76, width: 'auto' }}
             />
           </Link>
 

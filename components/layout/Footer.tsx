@@ -27,10 +27,10 @@ export default function Footer() {
               businesses across St. Johns County and Jacksonville.
             </p>
             <a
-              href="mailto:tndslaserengraving@gmail.com"
+              href="mailto:tn@tndslaserengraving.com"
               className="font-body text-sm text-white/55 hover:text-gold-light transition-colors duration-150 no-underline inline-block mt-3"
             >
-              tndslaserengraving@gmail.com
+              tn@tndslaserengraving.com
             </a>
           </div>
 

@@ -74,7 +74,7 @@ export default function BusinessPage() {
             <Link href="/custom-order?product=business-bulk" className="btn-gold">
               Request a Business Quote <ArrowRight size={16} aria-hidden="true" />
             </Link>
-            <a href="mailto:tndslaserengraving@gmail.com?subject=Business%20order%20inquiry" className="btn-outline">
+            <a href="mailto:tn@tndslaserengraving.com?subject=Business%20order%20inquiry" className="btn-outline">
               Email Us
             </a>
           </div>
@@ -171,7 +171,7 @@ export default function BusinessPage() {
             Request a Business Quote <ArrowRight size={16} aria-hidden="true" />
           </Link>
           <p className="font-body text-white/35 text-xs mt-4">
-            Or email <a href="mailto:tndslaserengraving@gmail.com" className="text-gold no-underline">tndslaserengraving@gmail.com</a>
+            Or email <a href="mailto:tn@tndslaserengraving.com" className="text-gold no-underline">tn@tndslaserengraving.com</a>
           </p>
         </div>
       </section>

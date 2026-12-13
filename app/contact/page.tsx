@@ -20,10 +20,10 @@ export default function ContactPage() {
       <div className="flex flex-col gap-3 mb-10">
         {[
           {
-            href: 'mailto:tndslaserengraving@gmail.com',
+            href: 'mailto:tn@tndslaserengraving.com',
             icon: Mail,
             label: 'Email',
-            value: 'tndslaserengraving@gmail.com',
+            value: 'tn@tndslaserengraving.com',
             external: false,
           },
           {

@@ -46,7 +46,7 @@ export async function POST(request: NextRequest) {
       await resend.emails.send({
         from: 'TNDS Laser Engraving <noreply@tndslaserengraving.com>',
         to: email,
-        replyTo: 'tndslaserengraving@gmail.com',
+        replyTo: 'tn@tndslaserengraving.com',
         subject: `How was your ${item.title}? Share your experience`,
         html: `
           <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; color: #333; padding: 32px 24px;">

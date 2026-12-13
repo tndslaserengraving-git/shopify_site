@@ -39,6 +39,7 @@ const BUSINESS_JSON_LD = {
   image: 'https://tndslaserengraving.com/tnds-logo-new.jpg',
   email: 'tndslaserengraving@gmail.com',
   address: { '@type': 'PostalAddress', addressLocality: 'St. Augustine', addressRegion: 'FL', addressCountry: 'US' },
+  founder: { '@type': 'Person', name: 'TN Dickinson Scholfield' },
   areaServed: ['St. Augustine, FL', 'St. Johns County, FL', 'Jacksonville, FL', 'Duval County, FL', 'Northeast Florida'],
   sameAs: [
     'https://www.instagram.com/tndslaserengraving',

@@ -27,9 +27,9 @@ export default function VeteranStory() {
             <span className="gold-text">Crafted with Pride.</span>
           </h2>
           <p className="font-body text-white/50 text-base leading-relaxed mb-4">
-            TNDS Laser Engraving was founded in St. Augustine by a U.S. military veteran who brought
-            the same discipline, attention to detail, and commitment to excellence from
-            service into every engraved piece we create.
+            TNDS is my name: TN Dickinson Scholfield. After 23 years in the U.S. Army, I brought
+            the same discipline, attention to detail, and commitment to excellence into every
+            piece I engrave here in St. Augustine. If it carries my initials, it&apos;s top notch.
           </p>
           <p className="font-body text-white/50 text-base leading-relaxed mb-8">
             Whether it&apos;s a personalized gift for a loved one, an engraving on something you
@@ -73,7 +73,7 @@ export default function VeteranStory() {
           >
             <Image
               src="/owner.jpg"
-              alt="Owner of TNDS Laser Engraving"
+              alt="TN Dickinson Scholfield, owner of TNDS Laser Engraving"
               fill
               className="object-cover object-top"
               sizes="(max-width: 768px) 100vw, 50vw"

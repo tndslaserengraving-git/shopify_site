@@ -3,7 +3,7 @@ import VeteranBadge from '@/components/ui/VeteranBadge';
 
 export const metadata = {
   title: 'About',
-  description: 'Meet TNDS Laser Engraving, a veteran-owned laser engraving studio in St. Augustine, FL.',
+  description: 'Meet TN Dickinson Scholfield, a 23-year U.S. Army veteran and the maker behind TNDS Laser Engraving in St. Augustine, FL.',
 };
 
 export default function AboutPage() {
@@ -35,9 +35,9 @@ export default function AboutPage() {
             <span className="gold-text">Crafted with Pride.</span>
           </h1>
           <p className="font-body text-white/60 text-lg leading-relaxed max-w-2xl">
-            TNDS Laser Engraving was founded by a U.S. military veteran determined
-            to bring the same precision, discipline, and commitment to excellence from
-            service into every laser-engraved piece we create.
+            TNDS Laser Engraving is run by TN Dickinson Scholfield, a 23-year U.S. Army
+            veteran who brings the same precision, discipline, and commitment to excellence
+            from service into every laser-engraved piece.
           </p>
         </div>
       </div>
@@ -48,7 +48,7 @@ export default function AboutPage() {
           {
             icon: Shield,
             title: 'Veteran-Owned',
-            body: 'Founded and operated by a U.S. military veteran. Service is in our DNA.',
+            body: 'Founded and run by a 23-year U.S. Army veteran. Service is in our DNA.',
           },
           {
             icon: Star,
@@ -85,24 +85,32 @@ export default function AboutPage() {
           className="font-heading font-black text-brand-text mt-2 mb-6"
           style={{ fontSize: 'clamp(22px, 3vw, 30px)', letterSpacing: '-0.01em' }}
         >
-          From the Field to the Workshop
+          The Name Behind the Name
         </h2>
         <div className="space-y-4 font-body text-white/50 text-base leading-relaxed">
           <p>
-            After years of military service, our founder discovered a love for craftsmanship
-            and the art of laser engraving. What started as a hobby quickly became a passion —
-            and then a business built around creating meaningful, personalized pieces.
+            TNDS are my initials: TN Dickinson Scholfield. When I started engraving, I wanted a
+            name that stood for the standard I hold my work to, so I turned my initials into{' '}
+            <strong className="text-white/80">Top Notch Design Studio</strong>. Today it&apos;s TNDS
+            Laser Engraving, but the meaning hasn&apos;t changed. My name is on every piece that
+            leaves my shop, and I don&apos;t put it on anything less than top notch.
           </p>
           <p>
-            Based in St. Augustine, Florida, TNDS Laser Engraving (Top Notch Design Studio)
-            specializes in custom laser engraving on wood, slate, acrylic, glass, leather, and
-            metal. We work with individuals, families, and businesses across St. Johns County,
-            Jacksonville, and Northeast Florida, and you&apos;ll find us at local markets
+            I served 23 years in the U.S. Army, where I learned that details matter and that you
+            finish the job right. I bring that same precision and discipline into the workshop.
+            What started as a hobby became a passion, and then a business built around meaningful,
+            personalized pieces.
+          </p>
+          <p>
+            I&apos;m based in St. Augustine, Florida, and I engrave wood, slate, acrylic, glass,
+            leather and metal. I work with individuals, families and businesses across St. Johns
+            County, Jacksonville and Northeast Florida, and you&apos;ll find me at local markets
             throughout the year.
           </p>
           <p>
-            Whether you need a wedding gift, a set of branded business cards, or a
-            commemorative piece for a fellow veteran — we're here to make it happen.
+            Whether it&apos;s a wedding gift, client gifts for your business, or a commemorative
+            piece for a fellow veteran, you&apos;re working directly with me from first message to
+            finished piece.
           </p>
         </div>
       </div>
